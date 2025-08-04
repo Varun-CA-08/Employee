@@ -1,0 +1,123 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.container {
+  max-width: 520px;
+  margin: 60px auto;
+  padding: 40px 30px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08), 0 6px 6px rgba(0,0,0,0.05);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  transition: transform 0.3s ease;
+}
+
+.header {
+  color: #2c7be5;
+  font-weight: 800;
+  font-size: 2rem;
+  margin-bottom: 35px;
+  text-align: center;
+  letter-spacing: 1.2px;
+  user-select: none;
+  text-shadow: 0 1px 3px rgba(44,123,229,0.4);
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.label {
+  flex-basis: 120px;
+  font-weight: 600;
+  color: #334e68;
+  user-select: none;
+}
+
+.input {
+  flex-grow: 1;
+  border-radius: 10px;
+  border: 1.8px solid #d0d7de;
+  padding: 12px 20px;
+  font-size: 1rem;
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.05);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+.input:focus {
+  border-color: #2c7be5;
+  box-shadow: 0 0 8px #2c7be5aa;
+  transform: scale(1.02);
+  outline: none;
+}
+
+.button {
+  background: linear-gradient(135deg, #2c7be5 0%, #0056b3 100%);
+  color: white;
+  padding: 14px;
+  width: 100%;
+  font-weight: 700;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(44,123,229,0.4), 0 8px 20px rgba(0,0,0,0.12);
+  transition: background 0.4s ease, box-shadow 0.4s ease, transform 0.3s ease;
+  user-select: none;
+}
+
+.button:hover {
+  background: linear-gradient(135deg, #0056b3 0%, #2c7be5 100%);
+  box-shadow: 0 8px 20px rgba(44,123,229,0.6), 0 12px 28px rgba(0,0,0,0.18);
+  transform: scale(1.05);
+}
+
+.profile-card {
+  margin-top: 40px;
+  padding: 28px 30px;
+  background-color: #eaf4ff;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(44,123,229,0.12), 0 6px 10px rgba(0,0,0,0.04);
+  color: #0d2f6f;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  user-select: none;
+}
+
